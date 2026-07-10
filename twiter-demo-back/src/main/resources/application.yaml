@@ -1,0 +1,16 @@
+
+spring:
+  application:
+    name: twiter-demo
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/twitter_demo
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+server:
+  port: 8080
